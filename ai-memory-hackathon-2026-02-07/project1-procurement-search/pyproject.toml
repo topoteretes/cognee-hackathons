@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "Add your description here"
 requires-python = ">=3.12"
 dependencies = [
-    "cognee==0.4.1",
+    "cognee==1.5.0",
     "cognee-community-vector-adapter-qdrant==0.1.0",
     "fastapi>=0.128.0",
     "llama-cpp-python>=0.3.16",
@@ -17,6 +17,6 @@ dependencies = [
 
 [project.optional-dependencies]
 cognee = [
-    "cognee==0.4.1",
+    "cognee==1.5.0",
     "cognee-community-vector-adapter-qdrant==0.1.0",
 ]
